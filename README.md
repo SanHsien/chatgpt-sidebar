@@ -129,3 +129,7 @@ CI 會執行相同的語法與 extension layout 驗證。
 ## 授權與來源
 
 程式碼採 [MIT License](LICENSE)。相關 prior art、第三方服務聲明與來源說明見 [`NOTICE.md`](NOTICE.md)。本專案不是 OpenAI / ChatGPT 官方產品，也未獲官方背書。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
