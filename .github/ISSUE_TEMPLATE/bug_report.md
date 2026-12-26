@@ -22,7 +22,7 @@ assignees: ''
 
 ## 環境資訊
 - **Chrome 版本**：
-- **作業系統**：Windows / macOS / Linux
+- **作業系統**：Windows 版本
 - **擴充功能版本／commit**：
 - **是否已登入 ChatGPT**：是／否
 
