@@ -4,6 +4,12 @@
 
 `v0.5.11`（2026-10-29）已發 GitHub Release：修好「顯示已寫入、輸入框卻是空的」，並含 postMessage 來源比對、DNR 錨定等修正。Chrome Web Store 已通過並公開 v0.5.11（2026-10-30 查公開頁，更新日期 2026-10-29；公開頁見 [`docs/STORE.md`](docs/STORE.md)）。商品詳細說明尚待更新。
 
+### 2026-12-31 商店詳細說明與資料去向
+
+[公開商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)為 v0.5.11。Overview 的英文短句已列四項，下一段繁中詳細說明只提摘要。比對 `1b9548b44e` 的[草稿](docs/STORE_LISTING.md#詳細說明)時，手動送出和資料去向寫在其他欄位，單獨複製詳細說明會漏掉兩者。
+
+本次依 [panel.js](panel.js)、[content.js](content.js) 和[隱私權政策](docs/privacy.html)補進可直接貼用的段落。檢查時只取詳細說明文字區塊，確認四項功能、翻譯與解釋的選字要求、使用者決定是否送出、送出後的資料處理及嵌入風險。未登入開發者後台、修改商店或上傳套件。
+
 ### 2026-12-30 商店文案覆核
 
 - 對照 `d3c07bc` 與 2026-12-28 的[商店公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)查核紀錄。英文簡短說明已提到四項功能，繁中詳細說明只介紹「摘要當前頁面」。

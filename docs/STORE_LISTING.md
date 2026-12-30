@@ -1,12 +1,12 @@
 # Chrome Web Store 上架包
 
-更新日期：2026-12-30
+更新日期：2026-12-31
 狀態：**已通過並公開**（商店公開 v0.5.11，與 GitHub Release 一致）
 
 公開頁：https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd
 項目 ID：`kilnbieekgofpkgbhohmogcjkebfflkd`
 
-> 2026-12-28 查核公開頁，2026-12-30 核對草稿。繁中詳細說明待授權刊登。版本的公開狀態與文案更新分開追蹤。
+> 2026-12-31 再查[公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)，並核對下方草稿。繁中詳細說明待授權刊登。版本的公開狀態與文案更新分開追蹤。
 
 ## 有空再改的商品說明（不需新 zip、不出新版）
 
@@ -17,6 +17,7 @@
 1. **簡短說明**若仍是舊句，改貼下方「簡短說明」。
 2. **詳細說明**整段換成下方「詳細說明」全文。
 3. 按 **儲存**。
+4. 刊登後，在公開頁的繁中詳細說明核對四項功能、選字條件與手動送出說明。英文短句和套件版本無法證明詳細說明已更新。
 
 這只改商店商品頁，不必上傳新套件，也不必為此再出新版。
 
@@ -49,13 +50,17 @@ Embed ChatGPT in Chrome’s side panel. One-click summarize, translate, explain,
 ### 詳細說明
 
 ```text
-ChatGPT Sidebar (Embedded) 讓你在瀏覽網頁時，於 Chrome 側邊欄使用自己的 ChatGPT 工作階段，並一鍵把目前頁面組成繁體中文提示詞。
+在 Chrome 側邊欄使用你已登入的 ChatGPT，閱讀網頁時就能準備繁體中文提示詞。
 
-主要功能
-• 側邊欄 iframe 載入 ChatGPT（需已登入）
-• 摘要／翻譯／解釋／大綱（翻譯／解釋需先選取文字）
-• 本機讀取目前分頁網址、標題、選取或可見文字；不上傳到本專案伺服器
-• 可編輯提示詞模板；設定存於 chrome.storage.sync
+使用方式
+• 按「摘要」整理網頁重點，或按「大綱」梳理文章結構。
+• 想處理特定段落，先選取文字，再按「翻譯」或「解釋」。
+• 擴充功能會把提示詞填入 ChatGPT 輸入框，不會自動送出。你可以先檢查、修改或刪除，再決定是否送出。
+
+資料與設定
+你按下功能按鈕時，擴充功能會在本機讀取所需的網址、標題、選取文字或頁面可見文字。本專案沒有自有後端。送出後，提示詞及其中的網頁內容由 OpenAI 依 ChatGPT 的服務條款與隱私權政策處理。
+
+你可以自訂提示詞範本，也可以在設定中關閉「摘要時附上頁面可見文字」。這個選項只影響摘要。設定儲存在 chrome.storage.sync，依你的 Chrome 同步設定處理。
 
 重要安全說明
 為了在側邊欄嵌入 ChatGPT，本擴充功能會移除 ChatGPT 網域的 Content-Security-Policy 與 X-Frame-Options。這會削弱 clickjacking 防護。請了解風險後再使用。本專案非 OpenAI／ChatGPT 官方產品。

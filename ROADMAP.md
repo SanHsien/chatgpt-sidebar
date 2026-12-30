@@ -13,7 +13,7 @@ v0.5.11 已於 2026-10-29 發 GitHub Release（`6e25686a36f1`），同日上傳 
 
 | 項目 | 為什麼 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 在 Chrome Developer Dashboard 把商品「詳細說明」換成 `docs/STORE_LISTING.md` 的新文案 | 2026-12-28 再查公開頁，英文簡短說明已列四項，繁中詳細說明仍只列摘要。2026-12-30 已核對倉庫草稿，待授權刊登。換文案要登入 Google 帳號進 [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) | 商店公開頁的詳細說明出現摘要／翻譯／解釋／大綱四項（重抓 `https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en` 核對）；`docs/STORE_LISTING.md` 的「狀態」行同一個 commit 更新；不需新 zip、不 bump 版本 | 維護者（登入 [Developer Dashboard](https://chrome.google.com/webstore/devconsole)） | `docs/STORE_LISTING.md:13-18`、`docs/STORE.md:12`、`docs/DECISIONS.md:6` |
+| 在 Chrome Developer Dashboard 把商品「詳細說明」換成 `docs/STORE_LISTING.md` 的新文案 | 2026-12-31 分開核對公開頁兩段文字。英文短句列出四項，繁中詳細說明仍只提摘要。[草稿](docs/STORE_LISTING.md#詳細說明)已補齊手動送出和資料去向，待授權刊登。換文案要登入 Google 帳號進 [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) | 商店公開頁的繁中詳細說明列出摘要、翻譯、解釋與大綱，並說明先選字、由使用者決定是否送出（重抓 `https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en` 核對）；`docs/STORE_LISTING.md` 的「狀態」行同一個 commit 更新；不需新 zip、不 bump 版本 | 維護者（登入 [Developer Dashboard](https://chrome.google.com/webstore/devconsole)） | [商店更新步驟](docs/STORE_LISTING.md#有空再改的商品說明不需新-zip不出新版)、`docs/STORE.md:12`、`docs/DECISIONS.md:6` |
 
 ## 中期：等條件成立再做
 
