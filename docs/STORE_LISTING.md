@@ -1,12 +1,12 @@
 # Chrome Web Store 上架包
 
-更新日期：2026-10-30
+更新日期：2026-12-30
 狀態：**已通過並公開**（商店公開 v0.5.11，與 GitHub Release 一致）
 
 公開頁：https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd
 項目 ID：`kilnbieekgofpkgbhohmogcjkebfflkd`
 
-> Cloud Agent 無法代登 Google Developer Dashboard。商品說明有空再貼即可，不擋發行。
+> 2026-12-28 查核公開頁，2026-12-30 核對草稿。繁中詳細說明待授權刊登。版本的公開狀態與文案更新分開追蹤。
 
 ## 有空再改的商品說明（不需新 zip、不出新版）
 
