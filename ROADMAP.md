@@ -9,11 +9,12 @@
 健康：open issue 0、open PR 0、Dependabot 與 code scanning 告警 0，CI／CodeQL／Pages 在 `main` 最近一次皆 success（2026-10-29 `gh` 查詢）。
 v0.5.11 已於 2026-10-29 發 GitHub Release（`6e25686a36f1`），同日上傳 Chrome Web Store，已通過並公開（2026-10-30 查公開頁版本 0.5.11）。
 
+2027-01-01 核對[商店公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)，726 字繁中詳細說明與[送審全文](docs/STORE_LISTING.md#詳細說明)逐字相同，英文簡短說明和 v0.5.11 版號未變。
+
 ## 近期：可以直接動手
 
 | 項目 | 為什麼 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 複核商店公開頁的繁中詳細說明 | 2026-12-31 已送審，後台顯示「待審查」。726 字讀回相符，套件仍為 v0.5.11。 | 待審查通過後，核對[公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)的繁中段落與[送審全文](docs/STORE_LISTING.md#詳細說明)，確認四項操作、選字條件、手動送出及資料去向。相符後同步更新商店文件與覆核紀錄，移除此列。 | 維護者或代理可查公開頁 | [送審紀錄](docs/STORE_LISTING.md#詳細說明送審紀錄)、[覆核紀錄](REVIEW.md) |
 
 ## 中期：等條件成立再做
 

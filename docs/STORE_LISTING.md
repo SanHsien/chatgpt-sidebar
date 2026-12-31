@@ -1,7 +1,7 @@
 # Chrome Web Store 上架包
 
-更新日期：2026-12-31
-套件 v0.5.11 已公開，與 GitHub Release 一致。**繁中詳細說明已送審，待 Google 審查。**
+更新日期：2027-01-01
+套件 v0.5.11 已公開，與 GitHub Release 一致。**繁中詳細說明已公開並核對全文。**
 
 公開頁：https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd
 項目 ID：`kilnbieekgofpkgbhohmogcjkebfflkd`
@@ -12,7 +12,7 @@
 
 儲存後重載頁面，送審後再讀回，兩次都與下方[詳細說明](#詳細說明)一致。共 726 字，依 UTF-8、LF 換行、不含末尾換行計算，SHA-256 為 `e0281d53cf9a96f951b71b22a29e31075beffb2fb6ecbe968795bcdad9e7723f`。
 
-後台已接受提交並顯示「待審查」。審查期間請保留現有提交。公開後，對照[商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)的繁中詳細說明，確認摘要、翻譯、解釋、大綱、選字條件、手動送出與資料去向。英文短句與版本號無法證明這段文字已更新。
+2027-01-01 02:18（台灣時間）核對[商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)，Overview 的繁中詳細說明與送審全文逐字相同，SHA-256 相符。英文簡短說明與套件版號未變。
 
 ## 目前套件
 

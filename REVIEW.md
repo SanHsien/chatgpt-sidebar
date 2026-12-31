@@ -4,6 +4,10 @@
 
 `v0.5.11`（2026-10-29）已發 GitHub Release：修好「顯示已寫入、輸入框卻是空的」，並含 postMessage 來源比對、DNR 錨定等修正。Chrome Web Store 已通過並公開 v0.5.11（2026-10-30 查公開頁，更新日期 2026-10-29；公開頁見 [`docs/STORE.md`](docs/STORE.md)）。2026-12-31 已另送審繁中詳細說明，公開頁待複核。
 
+### 2027-01-01 商店公開頁驗收
+
+台灣時間 02:18 讀取[公開商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)。Overview 的繁中詳細說明與 `7c1371fdb4` [送審全文](docs/STORE_LISTING.md#詳細說明)逐字相符，726 字的 SHA-256 也與[送審紀錄](docs/STORE_LISTING.md#詳細說明送審紀錄)一致。公開頁已說明摘要、翻譯、解釋、大綱、選取文字的條件、手動送出、資料去向和 clickjacking 風險。英文簡短說明和 v0.5.11 版號未變。
+
 ### 2026-12-31 商店詳細說明與資料去向
 
 送審前的[公開商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)為 v0.5.11。Overview 的英文短句已列四項，下一段繁中詳細說明只提摘要。比對 `1b9548b44e` 的[草稿](docs/STORE_LISTING.md#詳細說明)時，手動送出和資料去向寫在其他欄位，單獨複製詳細說明會漏掉兩者。
@@ -29,7 +33,7 @@
 | Notion 等頁翻譯／解釋／大綱 | **v0.5.4** 起有主機權限 |
 | Cloudflare 阻擋 UI | **目前無法測試** |
 | 未來 DOM 改版 | **長期觀測** |
-| Chrome Web Store | **已通過**（公開 v0.5.11）；繁中詳細說明已送審，待核對公開內容 |
+| Chrome Web Store | **已通過**（公開 v0.5.11）；2027-01-01 已核對公開的 726 字繁中詳細說明 |
 
 ## 已修復（節錄）
 
