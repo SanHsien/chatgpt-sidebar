@@ -15,7 +15,7 @@
 ## 2026-08-27：商店已通過；未決定修補前不出新版
 
 - Chrome Web Store 已通過並公開（套件 v0.5.10）：https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd
-- 商品詳細說明仍是舊文案；有空再改 Dashboard 即可，不必上傳新 zip、不急。
+- 當時的商品詳細說明仍是舊文案。2026-12-31 已單獨提交[繁中詳細說明](STORE_LISTING.md#詳細說明)，沿用原套件。
 - `main` 上未發行的 postMessage 來源比對與逾時文案，等維護者決定要發布修補時再 bump `manifest.json`、打 GitHub Release、上傳商店。（已由 2026-10-29 v0.5.11 發行取代）
 - 2026-07-31「不上架」已被 2026-07-31 挑戰上架與本次通過結果取代；GitHub Release 仍並行保留。
 

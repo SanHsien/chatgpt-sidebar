@@ -1,6 +1,6 @@
 # Chrome Web Store 與「問問 Gemini」對照
 
-更新日期：2026-08-27
+商店資訊更新於 2026-12-31。下方產品比較沿用 2026-08-27 的紀錄。
 
 ## 目前發行與上架策略
 
@@ -9,7 +9,7 @@
 - **操作手冊與可貼文案**：[`STORE_LISTING.md`](STORE_LISTING.md)
 - **隱私政策（上架 URL）**：https://sanhsien.github.io/chatgpt-sidebar/privacy.html （原文 [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md)）
 
-商店商品頁的**詳細說明**仍是舊的「摘要當前頁面」文案；可貼文案見 [`STORE_LISTING.md`](STORE_LISTING.md)。不急、不需新 zip。
+2026-12-31 已提交[繁中詳細說明](STORE_LISTING.md#詳細說明)，後台顯示「待審查」。這次只改文字，套件仍為 v0.5.11。
 
 技術代價（iframe＋移除 CSP／XFO）已在上架材料與 NOTICE 中披露。通過≠無安全代價。
 

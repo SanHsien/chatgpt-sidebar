@@ -1,25 +1,18 @@
 # Chrome Web Store 上架包
 
 更新日期：2026-12-31
-狀態：**已通過並公開**（商店公開 v0.5.11，與 GitHub Release 一致）
+套件 v0.5.11 已公開，與 GitHub Release 一致。**繁中詳細說明已送審，待 Google 審查。**
 
 公開頁：https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd
 項目 ID：`kilnbieekgofpkgbhohmogcjkebfflkd`
 
-> 2026-12-31 再查[公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)，並核對下方草稿。繁中詳細說明待授權刊登。版本的公開狀態與文案更新分開追蹤。
+## 詳細說明送審紀錄
 
-## 有空再改的商品說明（不需新 zip、不出新版）
+2026-12-31 在 [Chrome 開發人員資訊主頁](https://chrome.google.com/webstore/devconsole)選取 **ChatGPT Sidebar (Embedded)**，核對項目 ID 與中文（台灣）後，只替換「商店資訊」的「說明」欄。簡短說明、語言、權限與套件均未修改。
 
-商店**詳細說明**目前仍是舊文案（只提「摘要當前頁面」、依網址產生提示），與 v0.5 的摘要／翻譯／解釋／大綱不符。英文短句 Overview 第一行已正確。
+儲存後重載頁面，送審後再讀回，兩次都與下方[詳細說明](#詳細說明)一致。共 726 字，依 UTF-8、LF 換行、不含末尾換行計算，SHA-256 為 `e0281d53cf9a96f951b71b22a29e31075beffb2fb6ecbe968795bcdad9e7723f`。
 
-請開 [Chrome Developer Dashboard](https://chrome.google.com/webstore/devconsole) → 項目 **ChatGPT Sidebar (Embedded)** → **Store listing**：
-
-1. **簡短說明**若仍是舊句，改貼下方「簡短說明」。
-2. **詳細說明**整段換成下方「詳細說明」全文。
-3. 按 **儲存**。
-4. 刊登後，在公開頁的繁中詳細說明核對四項功能、選字條件與手動送出說明。英文短句和套件版本無法證明詳細說明已更新。
-
-這只改商店商品頁，不必上傳新套件，也不必為此再出新版。
+後台已接受提交並顯示「待審查」。審查期間請保留現有提交。公開後，對照[商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)的繁中詳細說明，確認摘要、翻譯、解釋、大綱、選字條件、手動送出與資料去向。英文短句與版本號無法證明這段文字已更新。
 
 ## 目前套件
 
@@ -150,9 +143,6 @@ node tools/pack-extension.mjs
 
 拒絕信（Purple Nickel）：隱私權政策連結無效。原因是 GitHub blob 頁對商店爬蟲不友善。已改靜態 HTML 公開頁 https://sanhsien.github.io/chatgpt-sidebar/privacy.html ，並於 2026-08 重送通過。
 
-## Agent 做不到的事
+## 操作範圍
 
-- 登入你的 Google 帳號／通過 2FA
-- 代改 Developer Dashboard 的商品說明
-- 代上傳 zip 或按發布
-- 拍攝你本機已登入 ChatGPT 的真實截圖
+登入及身分驗證由維護者完成。如需已登入 ChatGPT 的實機截圖，也由維護者提供。這次授權只涵蓋上述繁中詳細說明，未授權上傳套件或變更其他欄位。

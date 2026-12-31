@@ -13,7 +13,7 @@ v0.5.11 已於 2026-10-29 發 GitHub Release（`6e25686a36f1`），同日上傳 
 
 | 項目 | 為什麼 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
-| 在 Chrome Developer Dashboard 把商品「詳細說明」換成 `docs/STORE_LISTING.md` 的新文案 | 2026-12-31 分開核對公開頁兩段文字。英文短句列出四項，繁中詳細說明仍只提摘要。[草稿](docs/STORE_LISTING.md#詳細說明)已補齊手動送出和資料去向，待授權刊登。換文案要登入 Google 帳號進 [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) | 商店公開頁的繁中詳細說明列出摘要、翻譯、解釋與大綱，並說明先選字、由使用者決定是否送出（重抓 `https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en` 核對）；`docs/STORE_LISTING.md` 的「狀態」行同一個 commit 更新；不需新 zip、不 bump 版本 | 維護者（登入 [Developer Dashboard](https://chrome.google.com/webstore/devconsole)） | [商店更新步驟](docs/STORE_LISTING.md#有空再改的商品說明不需新-zip不出新版)、`docs/STORE.md:12`、`docs/DECISIONS.md:6` |
+| 複核商店公開頁的繁中詳細說明 | 2026-12-31 已送審，後台顯示「待審查」。726 字讀回相符，套件仍為 v0.5.11。 | 待審查通過後，核對[公開頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)的繁中段落與[送審全文](docs/STORE_LISTING.md#詳細說明)，確認四項操作、選字條件、手動送出及資料去向。相符後同步更新商店文件與覆核紀錄，移除此列。 | 維護者或代理可查公開頁 | [送審紀錄](docs/STORE_LISTING.md#詳細說明送審紀錄)、[覆核紀錄](REVIEW.md) |
 
 ## 中期：等條件成立再做
 

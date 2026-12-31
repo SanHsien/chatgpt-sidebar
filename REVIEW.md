@@ -2,13 +2,15 @@
 
 ## 結論
 
-`v0.5.11`（2026-10-29）已發 GitHub Release：修好「顯示已寫入、輸入框卻是空的」，並含 postMessage 來源比對、DNR 錨定等修正。Chrome Web Store 已通過並公開 v0.5.11（2026-10-30 查公開頁，更新日期 2026-10-29；公開頁見 [`docs/STORE.md`](docs/STORE.md)）。商品詳細說明尚待更新。
+`v0.5.11`（2026-10-29）已發 GitHub Release：修好「顯示已寫入、輸入框卻是空的」，並含 postMessage 來源比對、DNR 錨定等修正。Chrome Web Store 已通過並公開 v0.5.11（2026-10-30 查公開頁，更新日期 2026-10-29；公開頁見 [`docs/STORE.md`](docs/STORE.md)）。2026-12-31 已另送審繁中詳細說明，公開頁待複核。
 
 ### 2026-12-31 商店詳細說明與資料去向
 
-[公開商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)為 v0.5.11。Overview 的英文短句已列四項，下一段繁中詳細說明只提摘要。比對 `1b9548b44e` 的[草稿](docs/STORE_LISTING.md#詳細說明)時，手動送出和資料去向寫在其他欄位，單獨複製詳細說明會漏掉兩者。
+送審前的[公開商品頁](https://chromewebstore.google.com/detail/chatgpt-sidebar-embedded/kilnbieekgofpkgbhohmogcjkebfflkd?hl=en)為 v0.5.11。Overview 的英文短句已列四項，下一段繁中詳細說明只提摘要。比對 `1b9548b44e` 的[草稿](docs/STORE_LISTING.md#詳細說明)時，手動送出和資料去向寫在其他欄位，單獨複製詳細說明會漏掉兩者。
 
-本次依 [panel.js](panel.js)、[content.js](content.js) 和[隱私權政策](docs/privacy.html)補進可直接貼用的段落。檢查時只取詳細說明文字區塊，確認四項功能、翻譯與解釋的選字要求、使用者決定是否送出、送出後的資料處理及嵌入風險。未登入開發者後台、修改商店或上傳套件。
+本次依 [panel.js](panel.js)、[content.js](content.js) 和[隱私權政策](docs/privacy.html)補進可直接貼用的段落。檢查時只取詳細說明文字區塊，確認四項功能、翻譯與解釋的選字要求、使用者決定是否送出、送出後的資料處理及嵌入風險。
+
+2026-12-31 依授權只送審 `7c1371fdb4` 的繁中詳細說明。後台草稿與公開套件均為 v0.5.11，權限清單一致。儲存重載與送審後兩次讀回的 726 字，SHA-256 均與[送審全文](docs/STORE_LISTING.md#詳細說明送審紀錄)相符。後台已確認提交，狀態為「待審查」。未上傳套件，其他商品欄位維持原值。
 
 ### 2026-12-30 商店文案覆核
 
@@ -27,7 +29,7 @@
 | Notion 等頁翻譯／解釋／大綱 | **v0.5.4** 起有主機權限 |
 | Cloudflare 阻擋 UI | **目前無法測試** |
 | 未來 DOM 改版 | **長期觀測** |
-| Chrome Web Store | **已通過**（公開 v0.5.11）；詳細說明待刊登與公開頁複核 |
+| Chrome Web Store | **已通過**（公開 v0.5.11）；繁中詳細說明已送審，待核對公開內容 |
 
 ## 已修復（節錄）
 
