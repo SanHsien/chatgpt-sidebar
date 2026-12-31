@@ -129,3 +129,11 @@ CI runs the same syntax and extension-layout checks.
 ## License and origin
 
 Source code is available under the [MIT License](LICENSE). See [`NOTICE.md`](NOTICE.md) for prior art, third-party-service notices, and provenance. This project is not an official OpenAI / ChatGPT product and is not endorsed by OpenAI.
+
+### Position on AI training
+
+This project is MIT-licensed, and anyone may use it under that license. What follows is the author's wish, not a license condition.
+
+AI companies that train on public knowledge should give the public fair access to the results. I object to training on public work while restricting legitimate public research, or offering the most capable models only to a select few. I ask companies that do this not to train on this project, or to change their practices first.
+
+Inspired by [MITNC 1.1](https://github.com/the-shop/mitnc). This project does not use that license.
